@@ -81,7 +81,7 @@
     その経路（NRODB を改修するか、新しいシステムを作るか）は、今年度中を目処に判断する（同 問5）。
     YKSP のフルモードの観測生データは、いまの解析ソフト（4096 点が上限）では読めず、CASA に移る必要がある（同 問6）
   owner_role: 計算機グループ
-  maintainers: 未記入
+  maintainers: 1
   repos:
     - {name: YATSUGATAKE-NRO45-sam45compat, url: https://github.com/nobeyama-radio-observatory/YATSUGATAKE-NRO45-sam45compat}
     - {name: nro45-interfaces, url: https://github.com/nobeyama-radio-observatory/nro45-interfaces}
@@ -91,6 +91,7 @@
     - 役割、取得の単位、所内 LAN からだけ取得できること、未決の事柄：YATSUGATAKE-NRO45-sam45compat の docs/plan.md の5
     - SAM45 とは別の観測生データになること：YATSUGATAKE-NRO45-sam45compat の README
     - 最終的な経路、判断の時期、解析ソフトの上限：聞き取り2026-11-19 問1、問3、問5、問6
+    - 担い手の数：聞き取り2026-12-14 問1
   note: >-
     YKSP の観測時系列データと観測生データを、SAM45 の経路（db-nrodb-nobeyama）とは別に保管し、観測者に配信する。観測者は、自分のグループとプロジェクトの単位で取得する。
     取得できるのは所内 LAN からだけで、リモートの観測者の取得の方法は決まっていない。データ経路の全体と未決の事柄は docs/data-path.md
